@@ -35,7 +35,5 @@
   - [Dynamics](https://drive.google.com/file/d/1RBFsg3tjFhJRX5YG8epgxFvnk_tCaPUe/view?usp=share_link)
   - [Statics And Dynamics](https://drive.google.com/file/d/1ApLSwodXHetWRT44xib86WGGKDxYvlt4/view?usp=share_link)
 
-***
 
-![snya5mv2dogewetc](https://github.com/muhamed-hassan/references-in-mathematics/assets/17825804/76b7a389-90bc-400d-b367-a7a7fa18810c)
 

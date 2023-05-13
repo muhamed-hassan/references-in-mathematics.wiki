@@ -18,6 +18,8 @@
 
 * [Linear Algebra](https://en.wikibooks.org/wiki/Linear_Algebra)
 
+* [Discrete Mathematics and its Applications](https://drive.google.com/file/d/11XSxahcXWvV-eYuCaufebVIHv8jg-jyc/view?usp=share_link)
+
 * [Discrete Mathematics](https://en.wikibooks.org/wiki/Discrete_Mathematics/Print_version)
 
 * [A Book of Abstract Algebra](https://github.com/muhamed-hassan/references-in-physics/files/10529360/A.Book.of.Abstract.Algebra.pdf)

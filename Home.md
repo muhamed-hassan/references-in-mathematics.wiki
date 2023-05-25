@@ -18,10 +18,6 @@
 
 * [Linear Algebra](https://en.wikibooks.org/wiki/Linear_Algebra)
 
-* [Discrete Mathematics and its Applications](https://drive.google.com/file/d/11XSxahcXWvV-eYuCaufebVIHv8jg-jyc/view?usp=share_link)
-
-* [Discrete Mathematics - wikibook](https://en.wikibooks.org/wiki/Discrete_Mathematics/Print_version)
-
 * [A Book of Abstract Algebra](https://github.com/muhamed-hassan/references-in-physics/files/10529360/A.Book.of.Abstract.Algebra.pdf)
 
 * [Algebra and Trigonometry](https://github.com/muhamed-hassan/references-in-physics/files/10529362/Algebra.and.Trigonometry.pdf)
@@ -35,5 +31,11 @@
   - [Dynamics](https://drive.google.com/file/d/1RBFsg3tjFhJRX5YG8epgxFvnk_tCaPUe/view?usp=share_link)
   - [Statics And Dynamics](https://drive.google.com/file/d/1ApLSwodXHetWRT44xib86WGGKDxYvlt4/view?usp=share_link)
 
+***
+***
 
+### `Education phase:` [University level](https://en.wikipedia.org/wiki/University)
 
+* [Discrete Mathematics - wikibook](https://en.wikibooks.org/wiki/Discrete_Mathematics/Print_version)
+
+* [Discrete Mathematics and its Applications](https://drive.google.com/file/d/11XSxahcXWvV-eYuCaufebVIHv8jg-jyc/view?usp=share_link)

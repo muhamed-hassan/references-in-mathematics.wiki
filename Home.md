@@ -14,6 +14,8 @@
 
 * [Handbook of Mathematics](https://github.com/muhamed-hassan/references-in-physics/files/10526968/Handbook.of.Mathematics.for.Engineers.and.Scientists.pdf)
 
+* [Introductory Statistics](https://github.com/user-attachments/files/18920688/Introductory.Statistics.7th.Ed.pdf)
+
 * [Introduction to Enumerative and Analytic Combinatorics](https://github.com/muhamed-hassan/references-in-physics/files/10526977/Introduction.to.Enumerative.and.Analytic.Combinatorics.pdf)
 
 * [Introductory Linear Algebra](https://en.wikibooks.org/wiki/Introductory_Linear_Algebra)

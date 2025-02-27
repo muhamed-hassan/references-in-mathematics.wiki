@@ -55,3 +55,8 @@
 * [Discrete Mathematics and its Applications](https://drive.google.com/file/d/11XSxahcXWvV-eYuCaufebVIHv8jg-jyc/view?usp=share_link)
 
 ![27xp-mount-rushmore-pix-videoSixteenByNineJumbo1600](https://github.com/user-attachments/assets/2530a356-5bc4-4526-ab22-1c42062d53cf)
+
+***
+***
+
+![anonymousbanner](https://github.com/user-attachments/assets/f0ea35cb-7bdd-4cb9-9714-2305fab9eff6)

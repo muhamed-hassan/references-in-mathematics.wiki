@@ -37,6 +37,8 @@
 
 * [Geometry - wiki](https://en.wikipedia.org/wiki/Geometry)
 
+* [Algebra - wiki](https://en.wikipedia.org/wiki/Algebra)
+
 ***
 
 ![mathematics](https://github.com/user-attachments/assets/ca099f55-e961-4ec2-bda6-7535d21e3800)

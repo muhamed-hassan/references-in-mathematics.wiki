@@ -35,6 +35,8 @@
   - [Dynamics](https://drive.google.com/file/d/1RBFsg3tjFhJRX5YG8epgxFvnk_tCaPUe/view?usp=share_link)
   - [Statics And Dynamics](https://drive.google.com/file/d/1ApLSwodXHetWRT44xib86WGGKDxYvlt4/view?usp=share_link)
 
+* [Geometry - wiki](https://en.wikipedia.org/wiki/Geometry)
+
 ***
 
 ![mathematics](https://github.com/user-attachments/assets/ca099f55-e961-4ec2-bda6-7535d21e3800)

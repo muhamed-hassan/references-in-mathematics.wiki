@@ -24,6 +24,8 @@
 
 * [A Book of Abstract Algebra](https://github.com/muhamed-hassan/references-in-physics/files/10529360/A.Book.of.Abstract.Algebra.pdf)
 
+* [Abstract Algebra - wikibook](https://en.wikibooks.org/wiki/Abstract_Algebra)
+
 * [Algebra and Trigonometry](https://github.com/muhamed-hassan/references-in-physics/files/10529362/Algebra.and.Trigonometry.pdf)
 
 * [Calculus](https://drive.google.com/file/d/1_XVkMu8W2UCbA8ckQX4y9WUNzyMWA1uK/view?usp=share_link)

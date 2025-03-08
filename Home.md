@@ -38,8 +38,6 @@
 
 ***
 
-![mathematics](https://github.com/user-attachments/assets/ca099f55-e961-4ec2-bda6-7535d21e3800)
-
 ![maths_2000](https://github.com/user-attachments/assets/e0a7da36-0dac-42b1-91c0-c087aa2819ec)
 
 ![Tablet-showing-a-spreadsheet-and-a-paper-with-statistic-charts_shutterstock_925173761](https://github.com/user-attachments/assets/9d6ef278-b46e-41bf-8ec4-cf3042291985)

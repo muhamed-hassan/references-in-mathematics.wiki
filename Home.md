@@ -14,10 +14,6 @@
 
 * [Handbook of Mathematics](https://github.com/muhamed-hassan/references-in-physics/files/10526968/Handbook.of.Mathematics.for.Engineers.and.Scientists.pdf)
 
-* [Introductory Statistics](https://github.com/user-attachments/files/18920688/Introductory.Statistics.7th.Ed.pdf)
-
-* [Introduction to Enumerative and Analytic Combinatorics](https://github.com/muhamed-hassan/references-in-physics/files/10526977/Introduction.to.Enumerative.and.Analytic.Combinatorics.pdf)
-
 * [Algebra - wiki](https://en.wikipedia.org/wiki/Algebra)
   - [A Book of Abstract Algebra](https://github.com/muhamed-hassan/references-in-physics/files/10529360/A.Book.of.Abstract.Algebra.pdf)
   - [Abstract Algebra - wikibook](https://en.wikibooks.org/wiki/Abstract_Algebra)
@@ -35,6 +31,10 @@
   - [Statics](https://drive.google.com/file/d/1S9-If9W7tYPR7bt2ga7koaZAZiCdIHoe/view?usp=share_link)
   - [Dynamics](https://drive.google.com/file/d/1RBFsg3tjFhJRX5YG8epgxFvnk_tCaPUe/view?usp=share_link)
   - [Statics And Dynamics](https://drive.google.com/file/d/1ApLSwodXHetWRT44xib86WGGKDxYvlt4/view?usp=share_link)
+
+* [Statistics - wiki](https://en.wikipedia.org/wiki/Statistics)
+  - [Introductory Statistics](https://github.com/user-attachments/files/18920688/Introductory.Statistics.7th.Ed.pdf)
+  - [Statistics - wikibook](https://en.wikibooks.org/wiki/Statistics)
 
 ***
 

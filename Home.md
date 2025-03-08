@@ -18,9 +18,7 @@
 
 * [Introduction to Enumerative and Analytic Combinatorics](https://github.com/muhamed-hassan/references-in-physics/files/10526977/Introduction.to.Enumerative.and.Analytic.Combinatorics.pdf)
 
-* [Introductory Linear Algebra](https://en.wikibooks.org/wiki/Introductory_Linear_Algebra)
-
-* [Linear Algebra](https://en.wikibooks.org/wiki/Linear_Algebra)
+* [Linear Algebra - wikibook](https://en.wikibooks.org/wiki/Linear_Algebra)
 
 * [A Book of Abstract Algebra](https://github.com/muhamed-hassan/references-in-physics/files/10529360/A.Book.of.Abstract.Algebra.pdf)
 

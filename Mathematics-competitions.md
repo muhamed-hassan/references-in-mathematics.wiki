@@ -1,0 +1,1 @@
+WTF are [mathematics competitions](https://en.wikipedia.org/wiki/List_of_mathematics_competitions) !!!??? ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌ 😱 🤪 🤡 🤓 😾

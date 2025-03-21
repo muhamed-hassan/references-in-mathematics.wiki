@@ -1,0 +1,1 @@
+WTF is [SAT](https://en.wikipedia.org/wiki/SAT) for beginners !!!??? ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌ 😱 🤪 🤡 🤓 😾

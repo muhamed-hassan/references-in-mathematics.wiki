@@ -1,0 +1,1 @@
+WTF is [GMAT](https://en.wikipedia.org/wiki/Graduate_Management_Admission_Test) for beginners !!!??? ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌ 😱 🤪 🤡 🤓 😾

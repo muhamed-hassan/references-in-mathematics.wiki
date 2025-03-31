@@ -1,14 +1,11 @@
 ![map-of-mathematics](https://github.com/muhamed-hassan/references-in-mathematics/assets/17825804/8c86ac05-c527-451b-9d75-38a747d6cdcc)
 
 ***
-
-# Theories:
-
-[Mathematics](https://en.wikipedia.org/wiki/Mathematics)
-
 ***
 
-# Suggested References:
+# Suggested references:
+
+* [Mathematics](https://en.wikipedia.org/wiki/Mathematics)
 
 * [Handbook of Mathematics](https://github.com/muhamed-hassan/references-in-physics/files/10526968/Handbook.of.Mathematics.for.Engineers.and.Scientists.pdf)
 

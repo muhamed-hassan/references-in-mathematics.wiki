@@ -5,7 +5,7 @@
 
 # Suggested references:
 
-* [Mathematics](https://en.wikipedia.org/wiki/Mathematics)
+* [Mathematics - wiki](https://en.wikipedia.org/wiki/Mathematics)
 
 * [Handbook of Mathematics](https://github.com/muhamed-hassan/references-in-physics/files/10526968/Handbook.of.Mathematics.for.Engineers.and.Scientists.pdf)
 

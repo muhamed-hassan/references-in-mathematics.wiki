@@ -5,8 +5,6 @@
 
 ![snya5mv2dogewetc](https://github.com/muhamed-hassan/references-in-mathematics/assets/17825804/76b7a389-90bc-400d-b367-a7a7fa18810c)
 
-![65654535d82f0c58637ee709_geometry-12884537](https://github.com/user-attachments/assets/6eb456b4-6485-41ed-82b4-9b26c94f1f98)
-
 ![Tablet-showing-a-spreadsheet-and-a-paper-with-statistic-charts_shutterstock_925173761](https://github.com/user-attachments/assets/9d6ef278-b46e-41bf-8ec4-cf3042291985)
 
 ***

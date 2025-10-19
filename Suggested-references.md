@@ -30,4 +30,7 @@
 
 ***
 
-What is a [mathematical notation](https://en.wikipedia.org/wiki/Mathematical_notation)?
+# What is a [mathematical notation](https://en.wikipedia.org/wiki/Mathematical_notation)?
+
+![338596](https://github.com/user-attachments/assets/bc59a9e4-9f1a-4ff8-a3ef-3fa6a39bb934)
+

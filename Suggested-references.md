@@ -27,3 +27,7 @@
 * [Statistics - wiki](https://en.wikipedia.org/wiki/Statistics)
   - [Introductory Statistics](https://github.com/user-attachments/files/18920688/Introductory.Statistics.7th.Ed.pdf)
   - [Statistics - wikibook](https://en.wikibooks.org/wiki/Statistics)
+
+***
+
+What is a [mathematical notation](https://en.wikipedia.org/wiki/Mathematical_notation)?

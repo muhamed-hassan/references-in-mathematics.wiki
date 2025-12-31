@@ -5,8 +5,6 @@
 * [Mathematics - wiki](https://en.wikipedia.org/wiki/Mathematics)
   - [Handbook of Mathematics](https://github.com/muhamed-hassan/references-in-physics/files/10526968/Handbook.of.Mathematics.for.Engineers.and.Scientists.pdf)
   - [Algebra - wiki](https://en.wikipedia.org/wiki/Algebra)
-    - [A Book of Abstract Algebra](https://github.com/muhamed-hassan/references-in-physics/files/10529360/A.Book.of.Abstract.Algebra.pdf)
-    - [Abstract Algebra - wikibook](https://en.wikibooks.org/wiki/Abstract_Algebra)
     - [Linear Algebra - wikibook](https://en.wikibooks.org/wiki/Linear_Algebra)
     - [Trigonometry - wikibook](https://en.wikibooks.org/wiki/Trigonometry)
   - [Geometry - wiki](https://en.wikipedia.org/wiki/Geometry)

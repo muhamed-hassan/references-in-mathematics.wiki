@@ -4,6 +4,7 @@
 
 * [Mathematics - wiki](https://en.wikipedia.org/wiki/Mathematics)
   - [Algebra - wiki](https://en.wikipedia.org/wiki/Algebra)
+  - [Basic algebra with applications](https://github.com/user-attachments/files/24390326/Basic.algebra.with.applications.pdf)
   - [Geometry - wiki](https://en.wikipedia.org/wiki/Geometry)
     - [Geometry - wikibook](https://en.wikibooks.org/wiki/Geometry)
   - [Trigonometry](https://en.wikipedia.org/wiki/Trigonometry)

@@ -4,10 +4,11 @@
 
 * [Mathematics - wiki](https://en.wikipedia.org/wiki/Mathematics)
   - [Algebra - wiki](https://en.wikipedia.org/wiki/Algebra)
-  - [Basic algebra with applications](https://github.com/user-attachments/files/24390326/Basic.algebra.with.applications.pdf)
+    - [Basic algebra with applications](https://github.com/user-attachments/files/24390326/Basic.algebra.with.applications.pdf)
+    - [Linear algebra and its applications](https://drive.google.com/file/d/1joGwqh-87UA2UHh9xUbQwpZQJ5Hrg8-_/view?usp=sharing)
   - [Geometry - wiki](https://en.wikipedia.org/wiki/Geometry)
     - [Geometry - wikibook](https://en.wikibooks.org/wiki/Geometry)
-  - [Trigonometry](https://en.wikipedia.org/wiki/Trigonometry)
+  - [Trigonometry - wiki](https://en.wikipedia.org/wiki/Trigonometry)
     - [Trigonometry - wikibook](https://en.wikibooks.org/wiki/Trigonometry)
   - [Calculus - wiki](https://en.wikipedia.org/wiki/Calculus)
     - [Calculus](https://drive.google.com/file/d/1_XVkMu8W2UCbA8ckQX4y9WUNzyMWA1uK/view?usp=share_link)

@@ -9,6 +9,7 @@
   - [Geometry - wiki](https://en.wikipedia.org/wiki/Geometry)
     - [Geometry - wikibook](https://en.wikibooks.org/wiki/Geometry)
   - [Trigonometry - wiki](https://en.wikipedia.org/wiki/Trigonometry)
+    - [Trigonometry](https://drive.google.com/file/d/1JTgWtN3544t-_i_BMkO_5xAVkruz_z5Y/view?usp=sharing)
     - [Trigonometry - wikibook](https://en.wikibooks.org/wiki/Trigonometry)
   - [Calculus - wiki](https://en.wikipedia.org/wiki/Calculus)
     - [Calculus](https://drive.google.com/file/d/1_XVkMu8W2UCbA8ckQX4y9WUNzyMWA1uK/view?usp=share_link)

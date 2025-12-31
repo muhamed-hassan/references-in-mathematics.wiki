@@ -3,7 +3,6 @@
 ***
 
 * [Mathematics - wiki](https://en.wikipedia.org/wiki/Mathematics)
-  - [Handbook of Mathematics](https://github.com/muhamed-hassan/references-in-physics/files/10526968/Handbook.of.Mathematics.for.Engineers.and.Scientists.pdf)
   - [Algebra - wiki](https://en.wikipedia.org/wiki/Algebra)
   - [Geometry - wiki](https://en.wikipedia.org/wiki/Geometry)
     - [Geometry - wikibook](https://en.wikibooks.org/wiki/Geometry)
